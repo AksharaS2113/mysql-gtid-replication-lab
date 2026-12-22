@@ -81,8 +81,3 @@ sql/02-replica-setup.sql      CHANGE REPLICATION SOURCE TO
 scripts/check-replication.sh  replica health check
 screenshots/                  output from the lab
 ```
-
-## Next steps
-
-- iSCSI block storage (targetcli and iscsiadm with CHAP) between the same two VMs
-- A Pacemaker cluster with a floating IP for failover
