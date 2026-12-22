@@ -1,0 +1,4 @@
+*.sql.gz
+full.sql
+.my.cnf
+*.pem
